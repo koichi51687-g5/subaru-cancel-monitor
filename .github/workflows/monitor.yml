@@ -1,12 +1,8 @@
 name: SUBARU 1月11日 空席監視
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/monitor.yml'
-  schedule:
-    - cron: '11,26,41,56 * * * *'
+  # Automatic runs paused on 2026-12-22 JST at owner's request.
+  # Restore the push/schedule triggers to resume automatic monitoring.
   workflow_dispatch:
     inputs:
       dry_run:
